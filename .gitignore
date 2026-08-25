@@ -1,0 +1,10 @@
+# IDE and build output
+.idea/
+*.iml
+**/out/
+**/bin/
+*.class
+
+# Editor and OS files
+.vscode/
+.DS_Store
